@@ -77,7 +77,7 @@ To use OmniPolish directly inside browser text areas (WhatsApp Web, Instagram We
 1. Open Chrome or Edge and go to `chrome://extensions/`.
 2. Toggle on **Developer mode** (top right corner).
 3. Click **Load unpacked** (top left).
-4. Select the folder: `C:\Users\madha\Desktop\omnipolish\web_extension`.
+4. Select the `web_extension/` folder inside this repository.
 5. Now, while typing in any web input, press **`Alt + R`** to polish!
 
 ---
@@ -102,3 +102,9 @@ Open `config.json` and set your free Gemini API key:
 * `"markdown"`: Uses standard `**bold**` and lists for ChatGPT, Gemini, Slack, and emails.
 * `"plain"`: Uses clean bullet points `•` and capitalization for Instagram DMs / SMS.
 * `"auto"`: Adapts automatically.
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
